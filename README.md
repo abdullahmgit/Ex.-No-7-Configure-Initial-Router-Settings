@@ -1,5 +1,4 @@
 ## Ex. No: 7 – Configure Initial Router Settings
-# Date: ___________
 ________________________________________
 # Objective
 To perform basic router configuration tasks in Cisco Packet Tracer including:<br>
@@ -16,7 +15,7 @@ ________________________________________<br>
 •	Console cable (RS-232 to Console)<br>
 ________________________________________<br>
 # Network Topology Diagram
-(Insert your Packet Tracer screenshot here showing Router R1 and PC with console connection)
+<img width="940" height="751" alt="Screenshot 2026-11-26 220828" src="https://github.com/user-attachments/assets/23bb7df2-6bc5-4335-8dba-e24cc5e862fc" />
 ________________________________________
 # Procedure
 # Part 1: Verify the Default Router Configuration
@@ -80,10 +79,17 @@ ________________________________________
 ________________________________________
 # Output (Attach Screenshots)
 •	Console connection to router<br>
+<img width="940" height="751" alt="Screenshot 2026-11-26 220828" src="https://github.com/user-attachments/assets/2fc352e4-597f-49c5-a910-65257e5334ca" />
 •	Running configuration before and after<br>
+<img width="836" height="395" alt="Screenshot 2026-11-26 222345" src="https://github.com/user-attachments/assets/87adf5e6-bce0-41b7-9aa9-62165b8280dd" />
+<img width="840" height="387" alt="Screenshot 2026-11-26 221955" src="https://github.com/user-attachments/assets/664efe65-0949-4cd2-ba29-5c390c65f802" />
 •	MOTD banner display<br>
+<img width="837" height="326" alt="Screenshot 2026-11-26 221227" src="https://github.com/user-attachments/assets/f4c41b20-1266-4159-ad77-17d4467acf4d" />
 •	Password prompts<br>
+<img width="880" height="845" alt="Screenshot 2026-11-26 221401" src="https://github.com/user-attachments/assets/b7bcffd5-11a2-4254-af63-0a4668997ca0" />
 •	Saved configuration in NVRAM and flash<br>
+<img width="825" height="577" alt="Screenshot 2026-11-26 221756" src="https://github.com/user-attachments/assets/e5491d40-8324-454b-8f20-a8d5e9bcd016" />
+
 ________________________________________
 # Result
 The router was successfully configured with hostname, banner, encrypted passwords, and secure console access. The configuration was verified and saved to NVRAM and flash, ensuring persistence across reboots.
